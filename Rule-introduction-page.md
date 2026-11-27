@@ -1,1 +1,2 @@
-Welcome to the Rules wiki!
+# TEST_WIKI_PAGE
+- 测试
